@@ -1,7 +1,9 @@
 # A modelling framework integrating external drivers and endogenous feedback for long-term dengue dynamics
 
-[**Download the code and model outputs (v1.0.0, ZIP)**](https://github.com/zmz48844/External-drivers-and-endogenous-feedback-for-dengue-dynamics/releases/download/v1.0.0/Dengue_Dynamics_Code_and_Results_v1.0.0.zip)
+This repository contains the source code, trained model parameters, simulation results and supplementary materials associated with the manuscript entitled “A modelling framework integrating external drivers and endogenous feedback for long-term dengue dynamics”.
 
-Extract the ZIP and open `paper_reproduction/README.md` for setup instructions and information on requesting access to the dengue case data. The restricted case data are not included.
+The repository includes implementations of temperature-driven and endogenous feedback models, simulation-based recovery experiments, sensitivity analyses, within-season forecasts and cross-regional analyses.
+
+Meteorological data are included. The original dengue case data are not publicly distributed due to data access restrictions. Information on data access and input requirements is provided in the README and INPUTS.md files.
 
 [Zenodo archive (DOI 10.5281/zenodo.25143828)](https://doi.org/10.5281/zenodo.25143828)
